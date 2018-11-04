@@ -1,5 +1,5 @@
 # Introduction
-**Goals**
+**Our Goal**
 
 When you want log user events on any of analytical tools you need to collect data from multiple data sources, that means a lot of coupling in your code and make your code unmaintainable, so our goal is write analytics with less coupling and code maintainable.
 
