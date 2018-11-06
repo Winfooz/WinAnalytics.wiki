@@ -1,5 +1,5 @@
 # @AnalyticsConfiguration
-This annotation make you able to enable or disable any of supported clients by annotate application class with this annotation like this
+This annotation make you able to config your analytics, like enable, disable and set apis keys by annotate application class with this annotation like this
 
 ```kotlin
 @AnalyticsConfiguration(AnalyticsClient(type = AnalyticsTypes.FIREBASE))
